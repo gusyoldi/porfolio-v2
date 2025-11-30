@@ -1,0 +1,27 @@
+---
+import { getCollection } from "astro:content";
+
+const projects = await getCollection("projects");
+---
+
+<section>
+  {
+    projects.map(({ data }) => (
+      <article>
+        <img src={data.image} alt={data.title} />
+        <h2>{data.title}</h2>
+        <h3>{data.subtitle}</h3>
+        <p>{data.description}</p>
+
+        <ul>
+          {data.technologies.map((t) => (
+            <li>{t}</li>
+          ))}
+        </ul>
+
+        {data.liveUrl && <a href={data.liveUrl}>Ver proyecto</a>}
+        {data.sourceUrl && <a href={data.sourceUrl}>Código fuente</a>}
+      </article>
+    ))
+  }
+</section>

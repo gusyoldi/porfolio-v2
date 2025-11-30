@@ -1,0 +1,16 @@
+---
+import astroImg from "../../assets/astro.svg";
+import SectionLayout from "../../layouts/SectionLayout.astro";
+---
+
+<SectionLayout>
+  <div class="inline-flex justify-between">
+    <img
+      id="background"
+      src={astroImg.src}
+      alt="Mi cara"
+      fetchpriority="high"
+    />
+    <p class="text-red-500">Bienvenido a mi porfolio</p>
+  </div>
+</SectionLayout>
