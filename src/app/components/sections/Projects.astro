@@ -1,0 +1,27 @@
+---
+import { getCollection } from "astro:content";
+import SectionLayout from "../../layouts/SectionLayout.astro";
+import Card from "../ui/Card.astro";
+
+const projects = await getCollection("projects");
+// const cards = projects.map(fromAstroProject);
+const fakeCards = Array.from({ length: 8 }, () => ({
+  title: "Compartí un dato",
+  subtitle: "Web App",
+  image: { url: "/images/projects/comparti-un-dato.png", alt: "asdas" },
+}));
+---
+
+<SectionLayout>
+  <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-4">
+    {
+      fakeCards.map((project) => (
+        <Card
+          title={project.title}
+          subtitle={project.subtitle}
+          image={project.image}
+        />
+      ))
+    }
+  </div>
+</SectionLayout>

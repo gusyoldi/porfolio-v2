@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer components {
+  .bg-primary {
+    @apply bg-blue-950;
+    background-color: #0c142e;
+  }
+
+  .text-primary {
+    @apply text-purple-600;
+    color: #9333ea;
+  }
+}
+
+.h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: white;
+}

@@ -1,0 +1,51 @@
+---
+import SectionLayout from "../../layouts/SectionLayout.astro";
+---
+
+<SectionLayout>
+  <div class="py-16 px-8 text-white">
+    <h2 class="text-3xl font-bold mb-8 text-center">Contacto</h2>
+    <form class="max-w-md mx-auto space-y-4">
+      <div>
+        <label for="name" class="block mb-2 text-sm font-medium">Nombre</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          class="w-full p-2.5 bg-blue-900/50 border border-blue-800 rounded-lg focus:ring-purple-500 focus:border-purple-500 text-white"
+          placeholder="Tu nombre"
+          required
+        />
+      </div>
+      <div>
+        <label for="email" class="block mb-2 text-sm font-medium">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          class="w-full p-2.5 bg-blue-900/50 border border-blue-800 rounded-lg focus:ring-purple-500 focus:border-purple-500 text-white"
+          placeholder="tu@email.com"
+          required
+        />
+      </div>
+      <div>
+        <label for="message" class="block mb-2 text-sm font-medium"
+          >Mensaje</label
+        >
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          class="w-full p-2.5 bg-blue-900/50 border border-blue-800 rounded-lg focus:ring-purple-500 focus:border-purple-500 text-white"
+          placeholder="Hola, me gustaría contactarte..."
+          required></textarea>
+      </div>
+      <button
+        type="submit"
+        class="w-full text-white bg-purple-600 hover:bg-purple-700 focus:ring-4 focus:outline-none focus:ring-purple-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center"
+      >
+        Enviar mensaje
+      </button>
+    </form>
+  </div>
+</SectionLayout>

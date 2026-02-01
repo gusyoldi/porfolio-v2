@@ -1,5 +1,7 @@
 ---
-image: "/images/projects/my-app.png"
+image:
+  url: "/images/projects/comparti-un-dato.png"
+  alt: "astro image"
 title: "My Awesome Project"
 subtitle: "Small description line"
 description: "Este es un proyecto donde construí X, Y y Z usando A, B y C."
