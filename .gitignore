@@ -26,3 +26,7 @@ pnpm-debug.log*
 # local
 .vscode/
 .mcp/
+
+# playwright
+playwright-report/
+test-results/

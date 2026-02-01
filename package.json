@@ -6,11 +6,16 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
     "astro": "astro"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.17",
     "astro": "^5.16.2",
     "tailwindcss": "^4.1.17"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.1"
   }
 }
