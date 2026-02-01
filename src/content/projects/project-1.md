@@ -10,5 +10,3 @@ technologies:
 liveUrl: "https://myapp.com"
 sourceUrl: "https://github.com/usuario/myapp"
 ---
-
-Contenido opcional extra (no suele usarse en portafolios).
